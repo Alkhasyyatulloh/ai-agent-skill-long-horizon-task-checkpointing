@@ -1,5 +1,10 @@
 # Long Horizon Task Checkpointing AI Agent Skill
 
+![Animated demo](demo.gif)
+
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
+
+
 A long horizon task checkpointing skill for AI agent (framework-agnostic) that checkpoints long-horizon agent tasks so work resumes after interruption without redoing or losing state.
 
 This long horizon task checkpointing is for creators and builders who use AI agent (framework-agnostic) and need a repeatable workflow instead of a one-off prompt. It solves this problem: You need a repeatable long horizon task checkpointing workflow instead of improvising each time.
